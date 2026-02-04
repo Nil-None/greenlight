@@ -1,0 +1,10 @@
+version: "2"
+sql:
+    - schema: "postgresql://neondb_owner:npg_VzvOCEq4Zs1H@ep-calm-block-adfxhwny-pooler.c-2.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+      queries: "remote/sql/queries.sql"
+      engine: "postgresql"
+      gen:
+          go:
+              package: "data"
+              out: "internal/data"
+              emit_json_tags: true
